@@ -1,0 +1,9 @@
+[submodule "ctx-switcher"]
+	path = ctx-switcher
+	url = https://github.com/UltDstroyer/ctx-switcher.git
+[submodule "ctx-agent"]
+	path = ctx-agent
+	url = https://github.com/UltDstroyer/local-ai-agent.git
+[submodule "ctx-voice"]
+	path = ctx-voice
+	url = https://github.com/UltDstroyer/voice-ai.git
