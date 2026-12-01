@@ -8,6 +8,15 @@ A shared checkout for three local-first Linux tools. Start with ctx-switcher to 
 | [ctx-agent](./ctx-agent) | Keep project context across coding sessions and approve the scope of coding jobs. |
 | [ctx-voice](./ctx-voice) | Add local speech recognition and spoken responses to Context Switcher. |
 
+## Demo
+
+[Watch the ctx terminal demo (31 seconds)](./docs/ctx-demo.mp4).
+
+The recording shows `ctx-switcher` creating two work contexts, saving a
+checkpoint while switching between them, and stopping monitoring on exit.
+It uses the real CLI and checkpoint code on headless Linux, with a stdio test
+transport because the recording environment blocks Unix sockets.
+
 ## Clone
 
 ```sh
